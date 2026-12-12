@@ -1,0 +1,6 @@
+{
+  "name": "DNA Panchang",
+  "description": "Hindu Calendar, Daily Panchang, Home Widgets, Vastu Compass, Janam Patra & Kundali Milan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

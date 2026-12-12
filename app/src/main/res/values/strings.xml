@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DNA Panchang</string>
+    <string name="widget_daily_description">DNA Panchang Daily Tithi, Nakshatra, Sunrise &amp; Muhurat</string>
+    <string name="widget_compact_description">DNA Panchang Compact Tithi &amp; Samvat Card</string>
+</resources>
